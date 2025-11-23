@@ -1,0 +1,30 @@
+# Build directories
+build/
+cmake-build-debug/
+cmake-build-release/
+
+# CMake files
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+install_manifest.txt
+
+# VSCode settings
+.vscode/
+*.code-workspace
+
+# macOS system files
+.DS_Store
+
+# Compiled binaries
+*.out
+*.o
+*.obj
+*.exe
+*.a
+*.so
+*.dll
+
+# Generated test binaries
+test*
