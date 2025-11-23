@@ -26,5 +26,3 @@ install_manifest.txt
 *.so
 *.dll
 
-# Generated test binaries
-test*
